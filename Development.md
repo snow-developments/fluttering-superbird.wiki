@@ -24,7 +24,7 @@ Compiling the Flutter engine for a new platform requires an exorbitant amount of
 
   - `fetch flutter`
   - `git -C src/flutter remote rename origin upstream`
-  - 
+  - `gclient sync`
 
 ## Resources
 
